@@ -1,0 +1,33 @@
+{
+  "time": "2026-12-30T16:43:19+00:00",
+  "trace": [
+    {
+      "check": "ready",
+      "status": "ok",
+      "ms": 0.0
+    },
+    {
+      "check": "hybrid:Almaty",
+      "status": "ok",
+      "ms": 0.0
+    },
+    {
+      "check": "hybrid:Алматы",
+      "status": "http_503",
+      "ms": 0.0
+    },
+    {
+      "check": "hybrid:Алматы",
+      "status": "ok",
+      "ms": 0.0
+    }
+  ],
+  "tokens": 0,
+  "api_cost_usd": 0,
+  "model_calls": 0,
+  "tool": "none",
+  "decision": "recheck",
+  "evidence": "The failure did not repeat consistently. Run the full suite again.",
+  "seconds": 0.0,
+  "source": "Simulation / recovered"
+}

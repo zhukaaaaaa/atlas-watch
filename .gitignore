@@ -1,0 +1,7 @@
+models/
+runs/
+__pycache__/
+.venv/
+STOP
+*.pyc
+.env

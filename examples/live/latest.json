@@ -1,0 +1,38 @@
+{
+  "time": "2026-12-30T16:43:26+00:00",
+  "trace": [
+    {
+      "check": "ready",
+      "status": "ok",
+      "ms": 1107.1
+    },
+    {
+      "check": "hybrid:Almaty",
+      "status": "ok",
+      "ms": 897.2
+    },
+    {
+      "check": "hybrid:Алматы",
+      "status": "ok",
+      "ms": 918.0
+    },
+    {
+      "check": "hybrid:Москва",
+      "status": "ok",
+      "ms": 979.0
+    },
+    {
+      "check": "hybrid:東京",
+      "status": "ok",
+      "ms": 888.5
+    }
+  ],
+  "tokens": 0,
+  "api_cost_usd": 0,
+  "model_calls": 0,
+  "tool": "none",
+  "decision": "healthy",
+  "evidence": "All baseline checks passed.",
+  "seconds": 4.79,
+  "source": "https://13.127.46.229"
+}

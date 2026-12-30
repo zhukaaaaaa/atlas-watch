@@ -1,0 +1,38 @@
+{
+  "time": "2026-12-30T16:43:22+00:00",
+  "trace": [
+    {
+      "check": "ready",
+      "status": "ok",
+      "ms": 0.0
+    },
+    {
+      "check": "hybrid:Almaty",
+      "status": "ok",
+      "ms": 0.0
+    },
+    {
+      "check": "hybrid:Алматы",
+      "status": "empty",
+      "ms": 0.0
+    },
+    {
+      "check": "hybrid:Алматы",
+      "status": "empty",
+      "ms": 0.0
+    },
+    {
+      "check": "hybrid:Almaty",
+      "status": "ok",
+      "ms": 0.0
+    }
+  ],
+  "tokens": 56,
+  "api_cost_usd": 0,
+  "model_calls": 1,
+  "tool": "check_english",
+  "decision": "alias_gap",
+  "evidence": "Алматы returned no results twice while Almaty passed. Review alias handling.",
+  "seconds": 0.22,
+  "source": "Simulation / alias"
+}

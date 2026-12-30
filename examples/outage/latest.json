@@ -1,0 +1,28 @@
+{
+  "time": "2026-12-30T16:43:22+00:00",
+  "trace": [
+    {
+      "check": "ready",
+      "status": "http_503",
+      "ms": 0.0
+    },
+    {
+      "check": "ready",
+      "status": "http_503",
+      "ms": 0.0
+    },
+    {
+      "check": "health",
+      "status": "http_503",
+      "ms": 0.0
+    }
+  ],
+  "tokens": 54,
+  "api_cost_usd": 0,
+  "model_calls": 1,
+  "tool": "check_health",
+  "decision": "review",
+  "evidence": "ready failed twice. Independent health check: http_503. Inspect service logs.",
+  "seconds": 0.18,
+  "source": "Simulation / outage"
+}
