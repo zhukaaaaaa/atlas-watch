@@ -53,3 +53,14 @@ A rule table can handle these three symptoms more cheaply. The planner is intent
 ## Optional GitHub Actions
 
 The workflow is disabled by default. To opt in on a trusted repository, set the repository variables ATLAS_ORIGIN to the verified HTTPS origin and WATCH_ENABLED to 1. Run manually first. The schedule is daily at 06:17 UTC. It uploads a report artifact for seven days. Clear WATCH_ENABLED to disable runs. The workflow has read-only repository permissions and no deployment credentials. Manual dispatch includes five offline evaluations. Scheduled jobs fetch the model only on repeated failures. Check Actions for run history. A green live run alone does not exercise model inference.
+
+## Trust boundaries
+
+- The model receives one of three labels. It cannot choose the host, query, command or file. A rejected decision goes to review. No API key is needed.
+- HTTPS is restricted to the configured Atlas IP. The CLI also accepts one loopback test endpoint. Redirects are disabled for probes. Responses must be JSON and at most 64 KiB.
+- Treat the workspace, Python runtime, runner and report directory as trusted. Use a private local directory for reports. Do not run unreviewed forks with credentials.
+- Verify EC2 address ownership after each stop/start. TLS authenticates the address, not ownership of the AWS account. Pause the workflow before releasing that address.
+- Native inference is in-process. Run it on a disposable runner without privileged credentials. Workflow timeout is ten minutes. The local stop flag interrupts between operations.
+- Automated checks do not prove security. The small fixture suite does not measure production accuracy. This prototype does not create pull requests, change production code or notify customers.
+
+Design references: [OpenAI agent safety](https://developers.openai.com/api/docs/guides/agent-builder-safety), [Anthropic agent evaluations](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents), [GitHub Actions secure use](https://docs.github.com/en/actions/reference/security/secure-use).
