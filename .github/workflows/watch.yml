@@ -22,6 +22,11 @@ jobs:
           python -m pip install --only-binary=:all: --require-hashes -r requirements.txt
       - run: python download.py
         if: github.event_name == 'workflow_dispatch'
+      - name: Configure CPU runtime
+        run: |
+          LIB="$(python -c 'import sysconfig; print(sysconfig.get_path("purelib"))')/llama_cpp/lib"
+          echo "LD_LIBRARY_PATH=$LIB:$LD_LIBRARY_PATH" >> "$GITHUB_ENV"
+      - run: python -c "import llama_cpp"
       - run: python evals.py
         if: github.event_name == 'workflow_dispatch'
       - name: Check live Atlas
@@ -35,4 +40,5 @@ jobs:
           name: atlas-report
           path: runs/
           retention-days: 7
+
 
