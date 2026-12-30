@@ -1,14 +1,12 @@
 @echo off
 setlocal
 cd /d "%~dp0"
-set PYTHONIOENCODING=utf-8
-if exist ".venv\Scripts\python.exe" (
-  set "PY=.venv\Scripts\python.exe"
-) else (
-  set "PY=python"
-  if exist "..\..\work\watch_locked\llama_cpp" set "PYTHONPATH=%CD%\..\..\work\watch_locked"
+if not exist ".venv\Scripts\python.exe" (
+  echo Create the virtual environment and install requirements as described in README.md.
+  pause
+  exit /b 1
 )
-"%PY%" repair_demo.py
+".venv\Scripts\python.exe" -E -s -X utf8 repair_demo.py
 if errorlevel 1 (
   echo See README.md for installation steps.
   pause
