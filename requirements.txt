@@ -4,4 +4,3 @@ markupsafe==3.0.4 --hash=sha256:434139499bb20b502ed3baa1f169e618f924a97e7a777fea
 numpy==2.6.0 --hash=sha256:f70aa880e06c55d07ad9b0575a524204309cbe16e19daf37c15e064e397f4e78 --hash=sha256:7fb5108428ca11eee17d8323ffaa75a9e3b27dcf5a24d59195eaecbbc7a7a6a3
 typing-extensions==4.16.0 --hash=sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8
 llama-cpp-python @ https://github.com/abetlen/llama-cpp-python/releases/download/v0.3.18/llama_cpp_python-0.3.18-cp313-cp313-win_amd64.whl ; sys_platform == "win32" --hash=sha256:ef0be9836f72b570d42f0a76ba35d00547f623452abb6497db013d77f5725558
-llama-cpp-python @ https://github.com/abetlen/llama-cpp-python/releases/download/v0.3.18/llama_cpp_python-0.3.18-cp313-cp313-linux_x86_64.whl ; sys_platform == "linux" --hash=sha256:deaac34c36c013c0ee64eddb3f0e06c16e05d6b5881428964f5c6678c5509696

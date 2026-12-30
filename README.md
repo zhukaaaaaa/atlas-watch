@@ -15,12 +15,11 @@ The simulated adapter strips non-ASCII characters. Its bundled repair template o
 
 ## Run locally
 
-Python 3.13, x86-64 CPU. Windows was tested with Python 3.13 and llama-cpp-python 0.3.18. Create and activate a virtual environment first.
+Windows x86-64, Python 3.13. The pinned native inference wheel is for Windows only. Windows was tested with Python 3.13 and llama-cpp-python 0.3.18. Create and activate a virtual environment first.
 
 ~~~sh
 python -m venv .venv
 # Windows PowerShell: .venv\Scripts\Activate.ps1
-# Linux: source .venv/bin/activate
 python -m pip install --only-binary=:all: --require-hashes -r requirements.txt
 python download.py
 python -m unittest
